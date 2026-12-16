@@ -1,7 +1,7 @@
 {
     "instagram":  "https://www.instagram.com/sahingozaslan/",
-    "facebook":  null,
+    "facebook":  false,
     "x":  "https://x.com/aslansahingozz",
     "linkedin":  null,
-    "whatsapp":  "https://wa.me/905558983876"
+    "whatsapp":  false
 }
