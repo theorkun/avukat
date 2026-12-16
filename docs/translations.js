@@ -151,7 +151,6 @@ Object.assign(window.LAW_TRANSLATIONS,{
   "Diğer Çalışma Alanları": "Other Practice Areas",
   "Diğer çalışma alanları": "Other practice areas",
   "Çalışma alanları alt menüsü": "Practice areas submenu",
-  "Adalet mülkün temelidir.": "Justice is the foundation of the state.",
   "Sosyal medya": "Social media",
   "Görüşme talebinizi e-posta ile iletin.": "Submit your appointment request by email.",
   "KVKK Aydınlatma Metni": "Personal Data Privacy Notice",
