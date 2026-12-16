@@ -1,0 +1,281 @@
+{
+    "biography":  [
+                      {
+                          "tr":  "2011–2015 yılları arasında Gazi Üniversitesi Hukuk Fakültesinde lisans eğitimini başarıyla tamamlamıştır.",
+                          "en":  "He successfully completed his undergraduate studies at Gazi University Faculty of Law between 2011 and 2015."
+                      },
+                      {
+                          "tr":  "2016 yılında avukatlık ruhsatını alarak Ankara’da serbest avukatlık yapmaya başlamıştır.",
+                          "en":  "He obtained his attorney\u0027s licence in 2016 and began independent legal practice in Ankara."
+                      },
+                      {
+                          "tr":  "Gazi Üniversitesi Sosyal Bilimler Enstitüsünde Medeni Hukuk alanında tezli yüksek lisans eğitimi gördüğü sırada çeşitli çalışmalar yapmış ve makaleler yazmıştır. Bu çalışmalar; fikir ve sanat eserleri, genel işlem koşulları, spor hukuku, faktoring, barter, swap, escrow ve eser sözleşmeleri, lex commissoria yasağı, geçit hakkı, sosyal medyada kişilik haklarının korunması, banka ve para hukuku ile arsa payı karşılığı inşaat sözleşmelerinin fesih veya dönme yoluyla sona ermesi konularını kapsamaktadır.",
+                          "en":  "During his thesis-based master\u0027s studies in Civil Law at Gazi University\u0027s Institute of Social Sciences, he conducted research and wrote articles on copyright and artistic works, standard contract terms, sports law, factoring agreements, barter agreements, swap agreements, escrow agreements, contracts for work, the prohibition of lex commissoria, rights of way, protection of personality rights on social media, banking and monetary law, and termination or rescission of construction agreements in exchange for land shares."
+                      },
+                      {
+                          "tr":  "CMK, çocuk CMK, yabancı CMK, KVKK (GDPR), bilişim hukuku, adli yardım ve sözleşme hukuku alanlarında sertifika, eğitim ve katılım belgeleri bulunmaktadır.",
+                          "en":  "He holds certificates and records of training and participation in criminal procedure, juvenile criminal procedure, criminal procedure involving foreign nationals, personal data protection (KVKK/GDPR), information technology law, legal aid and contract law."
+                      },
+                      {
+                          "tr":  "Hâlen Ankara’da avukatlık yapmaktadır. Ağırlıklı olarak ceza ve idare davaları, kişisel verilerin korunması, tapu ve tazminat davaları, sözleşmelerden doğan uyuşmazlıklar, boşanma ve aile hukuku, miras hukuku, şirketler hukuku ile iş hukuku alanlarında faaliyet göstermektedir.",
+                          "en":  "He currently practises law in Ankara. His work primarily concerns criminal cases, administrative proceedings, personal data protection, land title disputes, compensation claims, contractual disputes, divorce and related matters, inheritance and related matters, corporate law disputes and employment cases."
+                      },
+                      {
+                          "tr":  "Avukatlık mesleğinin bağımsızlık, gizlilik, mesleğin saygınlığını koruma, dürüstlük ve hukukun üstünlüğüne saygı ilkelerini daima ön planda tutmakta ve bu ilkelere bağlı kalmaktadır.",
+                          "en":  "He consistently prioritises and upholds the principles of the legal profession, including independence, confidentiality, preservation of professional dignity, honesty and respect for the rule of law."
+                      }
+                  ],
+    "excerpt":  {
+                    "tr":  "Gazi Üniversitesi Hukuk Fakültesi mezunu Aslan Şahingöz, 2016’dan bu yana Ankara’da avukatlık yapmaktadır.",
+                    "en":  "A graduate of Gazi University\u0027s Faculty of Law, Aslan Şahingöz has practised as an attorney in Ankara since 2016."
+                },
+    "areas":  [
+                  {
+                      "key":  "ceza",
+                      "slug":  "ceza-hukuku",
+                      "title":  "Ceza Hukuku",
+                      "enTitle":  "Criminal Law",
+                      "description":  "Soruşturma, yargılama ve savunmaya ilişkin hukuki meselelerin, dosyanın kendine özgü koşullarıyla değerlendirilmesi.",
+                      "enDescription":  "Assessment of matters involving investigations, proceedings and defence in light of the particular circumstances of the case.",
+                      "topics":  [
+                                     [
+                                         "Soruşturma süreçleri",
+                                         "Investigation proceedings"
+                                     ],
+                                     [
+                                         "Savunma ve dosya incelemesi",
+                                         "Defence and case review"
+                                     ],
+                                     [
+                                         "Yargılama sürecinin değerlendirilmesi",
+                                         "Assessment of court proceedings"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "idare",
+                      "slug":  "idare-ve-vergi-hukuku",
+                      "title":  "İdare ve Vergi Hukuku",
+                      "enTitle":  "Administrative \u0026 Tax Law",
+                      "description":  "Kamu kurumlarıyla ilişkiler, idari işlemler ve vergi uyuşmazlıklarına dair konuların ilgili belgelerle ele alınması.",
+                      "enDescription":  "Review of matters involving public authorities, administrative acts and tax disputes alongside the relevant documents.",
+                      "topics":  [
+                                     [
+                                         "İdari işlem ve kararlar",
+                                         "Administrative acts and decisions"
+                                     ],
+                                     [
+                                         "Kamu kurumlarıyla uyuşmazlıklar",
+                                         "Disputes involving public authorities"
+                                     ],
+                                     [
+                                         "Vergi uyuşmazlıkları",
+                                         "Tax disputes"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "is",
+                      "slug":  "is-hukuku",
+                      "title":  "İş Hukuku",
+                      "enTitle":  "Employment Law",
+                      "description":  "Çalışma ilişkileri, iş sözleşmeleri ve işçi–işveren uyuşmazlıklarının somut olayın koşullarına göre değerlendirilmesi.",
+                      "enDescription":  "Assessment of working relationships, employment contracts and employee–employer disputes according to the facts of the matter.",
+                      "topics":  [
+                                     [
+                                         "İş sözleşmeleri",
+                                         "Employment contracts"
+                                     ],
+                                     [
+                                         "Çalışma ilişkileri",
+                                         "Working relationships"
+                                     ],
+                                     [
+                                         "İşçi ve işveren uyuşmazlıkları",
+                                         "Employee and employer disputes"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "kvkk",
+                      "slug":  "kisisel-verilerin-korunmasi",
+                      "title":  "Kişisel Verilerin Korunması",
+                      "enTitle":  "Personal Data Protection",
+                      "description":  "Kişisel verilerin işlenmesi, gizlilik ve veri güvenliğiyle ilgili hukuki konuların değerlendirilmesi.",
+                      "enDescription":  "Assessment of legal matters concerning personal data processing, privacy and data security.",
+                      "topics":  [
+                                     [
+                                         "Kişisel veri süreçleri",
+                                         "Personal data processes"
+                                     ],
+                                     [
+                                         "Gizlilik ve veri güvenliği",
+                                         "Privacy and data security"
+                                     ],
+                                     [
+                                         "Bilgilendirme metinleri",
+                                         "Privacy information notices"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "medeni",
+                      "slug":  "medeni-hukuk",
+                      "title":  "Medeni Hukuk",
+                      "enTitle":  "Civil Law",
+                      "description":  "Kişiler, aile, miras ve mülkiyet ilişkilerinden doğan meselelerin, her konunun kendi koşulları içinde incelenmesi.",
+                      "enDescription":  "Review of matters involving individuals, family, inheritance and ownership in their particular context.",
+                      "topics":  [
+                                     [
+                                         "Kişiler hukuku",
+                                         "Law of persons"
+                                     ],
+                                     [
+                                         "Miras ilişkileri",
+                                         "Inheritance matters"
+                                     ],
+                                     [
+                                         "Mülkiyet ilişkileri",
+                                         "Ownership matters"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "aile",
+                      "slug":  "aile-hukuku",
+                      "title":  "Aile Hukuku",
+                      "enTitle":  "Family Law",
+                      "description":  "Aile ilişkileri, boşanma ve ayrılık süreçlerinden doğan hukuki konuların kişisel öncelikler gözetilerek değerlendirilmesi.",
+                      "enDescription":  "Assessment of matters arising from family relationships, divorce and separation with regard to individual priorities.",
+                      "topics":  [
+                                     [
+                                         "Aile ilişkileri",
+                                         "Family relationships"
+                                     ],
+                                     [
+                                         "Boşanma ve ayrılık",
+                                         "Divorce and separation"
+                                     ],
+                                     [
+                                         "Aile içi mali konular",
+                                         "Financial matters within families"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "sozlesme",
+                      "slug":  "sozlesmeler-hukuku",
+                      "title":  "Sözleşmeler Hukuku",
+                      "enTitle":  "Contract Law",
+                      "description":  "Sözleşmelerin hazırlanması, mevcut metinlerin incelenmesi ve sözleşme ilişkilerinden doğan meselelerin değerlendirilmesi.",
+                      "enDescription":  "Preparation and review of agreements and assessment of matters arising from contractual relationships.",
+                      "topics":  [
+                                     [
+                                         "Sözleşme incelemesi",
+                                         "Contract review"
+                                     ],
+                                     [
+                                         "Sözleşme hazırlığı",
+                                         "Contract preparation"
+                                     ],
+                                     [
+                                         "Sözleşme uyuşmazlıkları",
+                                         "Contractual disputes"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "ticaret",
+                      "slug":  "ticaret-ve-sirketler-hukuku",
+                      "title":  "Ticaret \u0026 Şirketler Hukuku",
+                      "enTitle":  "Commercial \u0026 Corporate Law",
+                      "description":  "Şirket faaliyetleri, ticari ilişkiler ve ticari uyuşmazlıkların işin kapsamıyla birlikte ele alınması.",
+                      "enDescription":  "Review of corporate activities, commercial relationships and business disputes within their commercial context.",
+                      "topics":  [
+                                     [
+                                         "Şirket faaliyetleri",
+                                         "Corporate activities"
+                                     ],
+                                     [
+                                         "Ticari ilişkiler",
+                                         "Commercial relationships"
+                                     ],
+                                     [
+                                         "Ticari uyuşmazlıklar",
+                                         "Commercial disputes"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "gayrimenkul",
+                      "slug":  "gayrimenkul-hukuku",
+                      "title":  "Gayrimenkul Hukuku",
+                      "enTitle":  "Real Estate Law",
+                      "description":  "Taşınmaz, tapu, kira ve mülkiyet ilişkilerine dair meselelerin dayanak belgeler üzerinden incelenmesi.",
+                      "enDescription":  "Review of matters involving property, title, tenancy and ownership on the basis of supporting documents.",
+                      "topics":  [
+                                     [
+                                         "Tapu ve mülkiyet",
+                                         "Title and ownership"
+                                     ],
+                                     [
+                                         "Kira ilişkileri",
+                                         "Tenancy relationships"
+                                     ],
+                                     [
+                                         "Taşınmaz uyuşmazlıkları",
+                                         "Property disputes"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "tazminat",
+                      "slug":  "tazminat-hukuku",
+                      "title":  "Tazminat Hukuku",
+                      "enTitle":  "Compensation Law",
+                      "description":  "Zarar ve sorumluluk ilişkilerinden doğan tazminat meselelerinin olayın özellikleri ve mevcut belgelerle değerlendirilmesi.",
+                      "enDescription":  "Assessment of compensation matters arising from harm and liability in light of the facts and available documents.",
+                      "topics":  [
+                                     [
+                                         "Zararın değerlendirilmesi",
+                                         "Assessment of harm"
+                                     ],
+                                     [
+                                         "Maddi tazminat konuları",
+                                         "Pecuniary compensation matters"
+                                     ],
+                                     [
+                                         "Manevi tazminat konuları",
+                                         "Non-pecuniary compensation matters"
+                                     ]
+                                 ]
+                  },
+                  {
+                      "key":  "icra",
+                      "slug":  "icra-ve-alacaklar",
+                      "title":  "İcra \u0026 Alacaklar",
+                      "enTitle":  "Enforcement \u0026 Receivables",
+                      "description":  "Alacak ve borç ilişkileri ile takip süreçlerinin dayanak belgeler üzerinden ele alınması.",
+                      "enDescription":  "Review of receivables, debt relationships and enforcement matters on the basis of supporting documents.",
+                      "topics":  [
+                                     [
+                                         "Alacak ilişkileri",
+                                         "Receivables matters"
+                                     ],
+                                     [
+                                         "Borç ilişkileri",
+                                         "Debt relationships"
+                                     ],
+                                     [
+                                         "Takip süreçleri",
+                                         "Enforcement processes"
+                                     ]
+                                 ]
+                  }
+              ],
+    "biographyQuote":  {
+                           "tr":  "“Görevimizi yaparken kimseye, ne müvekkile ne hâkime, hele ne de iktidara tabiyiz. Bizim aşağımızda kişilerin varlığı iddiasında değiliz. Fakat hiçbir hiyerarşik üst de tanımıyoruz. En kıdemsizin en kıdemliden veya isim yapmış olandan farkı yoktur. Avukatlar tarih boyunca köle kullanmadılar ama hiçbir zaman efendileri de olmadı!”",
+                           "en":  "“In performing our duties, we are subject to no one: neither the client nor the judge, and certainly not those in power. We do not claim that others are beneath us. Yet we recognise no hierarchical superior. The least senior is no different from the most senior or the most renowned. Throughout history, lawyers have never kept slaves, but neither have they ever had masters!”",
+                           "attribution":  "Molierac"
+                       }
+}

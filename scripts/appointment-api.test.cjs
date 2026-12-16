@@ -1,0 +1,16 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),http=require('node:http');
+const {createAppointmentHandler}=require('./appointment-api.cjs');
+const valid={name:'Test Kullanıcı',email:'test@example.test',topic:'aile',date:'2099-01-15',time:'14:30',website:'',privacyAcknowledgement:'read-v1'};
+async function request(t,{data=valid,transport,env={},origin='http://127.0.0.1:8098',method='POST',raw}={}){const server=http.createServer(createAppointmentHandler({transport,env}));await new Promise(r=>server.listen(0,'127.0.0.1',r));t.after(()=>server.close());return fetch('http://127.0.0.1:'+server.address().port,{method,headers:{'Content-Type':'application/json',Origin:origin},body:method==='GET'?undefined:raw||JSON.stringify(data)})}
+test('SMTP kabulü sonrası başarı, sabit alıcı ve yanıt adresi',async t=>{let mail;const res=await request(t,{env:{MAIL_FROM:'office@example.test',APPOINTMENT_TO:'recipient@example.test'},transport:{sendMail:async m=>{mail=m;return {accepted:['recipient@example.test']}}}});assert.equal(res.status,200);assert.equal((await res.json()).ok,true);assert.equal(mail.to,'recipient@example.test');assert.equal(mail.replyTo,valid.email);assert(mail.text.includes('14:30 (Türkiye saati)'))});
+test('SMTP kurulmadan gönderilmiş gibi göstermez',async t=>assert.equal((await request(t)).status,503));
+test('SMTP hatasında başarı vermez',async t=>assert.equal((await request(t,{transport:{sendMail:async()=>{throw Error('test')}}})).status,502));
+test('SMTP alıcıyı reddederse başarı vermez',async t=>assert.equal((await request(t,{transport:{sendMail:async()=>({accepted:[]})}})).status,502));
+for(const data of [{...valid,email:'a\r\nBcc: hidden@example.test'},{...valid,date:'2020-01-01'},{...valid,date:'2099-02-31'},{...valid,time:'25:00'},{...valid,topic:'unknown'},{...valid,website:'spam'},{...valid,name:' '}])test('geçersiz veriyi reddeder '+JSON.stringify(Object.keys(data).filter(k=>data[k]!==valid[k])),async t=>assert.equal((await request(t,{data})).status,400));
+test('başka origin isteğini reddeder',async t=>assert.equal((await request(t,{origin:'https://other.example.test'})).status,403));
+test('büyük veriyi reddeder',async t=>assert.equal((await request(t,{raw:'x'.repeat(5000)})).status,413));
+test('hatalı JSON reddedilir',async t=>assert.equal((await request(t,{raw:'{'})).status,400));
+test('GET reddedilir',async t=>assert.equal((await request(t,{method:'GET'})).status,405));
+test('hız sınırı uygulanır',async t=>{const server=http.createServer(createAppointmentHandler());await new Promise(r=>server.listen(0,'127.0.0.1',r));t.after(()=>server.close());let res;for(let i=0;i<6;i++)res=await fetch('http://127.0.0.1:'+server.address().port,{method:'POST',headers:{Origin:'http://127.0.0.1:8098','Content-Type':'application/json'},body:JSON.stringify(valid)});assert.equal(res.status,429)});
+
+test('KVKK kutusu işaretlenmeden talep reddedilir',async t=>{let sent=false;const res=await request(t,{data:{...valid,privacyAcknowledgement:undefined},transport:{sendMail:async()=>{sent=true;return {accepted:['test@example.test']}}}});assert.equal(res.status,400);assert.equal((await res.json()).code,'PRIVACY_REQUIRED');assert.equal(sent,false)});

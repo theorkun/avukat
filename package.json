@@ -1,0 +1,1 @@
+{"name":"aslan-sahingoz-local","private":true,"scripts":{"start":"node preview.cjs","test":"node --test scripts/appointment-api.test.cjs"},"dependencies":{"nodemailer":"^10.6.7"}}

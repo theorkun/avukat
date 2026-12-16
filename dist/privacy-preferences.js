@@ -1,0 +1,10 @@
+﻿(()=>{
+ const key='aslan-sahingoz-cookie-notice',lifetime=180*24*60*60*1000;
+ const panel=document.createElement('section');panel.className='cookie-notice';panel.dataset.noI18n='';panel.setAttribute('aria-labelledby','cookie-notice-title');panel.tabIndex=-1;
+ let read=false;try{const record=JSON.parse(localStorage.getItem(key)||'null');read=record?.version===1&&record.expires>Date.now()}catch{}
+ panel.hidden=read;document.body.append(panel);let opener=null;
+ function render(){const en=document.documentElement.lang==='en';panel.innerHTML=`<div class="cookie-notice-symbol" aria-hidden="true">◈</div><div class="cookie-notice-copy"><h2 id="cookie-notice-title">${en?'Your privacy matters.':'Gizliliğiniz bizim için önemli.'}</h2><p>${en?'This site uses no advertising or analytics cookies. Your language and appearance choices are stored in this browser.':'Bu sitede reklam ve analiz çerezi kullanılmaz. Dil ve görünüm tercihleriniz bu tarayıcıda saklanır.'}</p></div><div class="cookie-notice-actions"><a href="cerez-politikasi.html">${en?'Read the policy':'Politikayı İncele'}</a><button type="button">${en?'Understood':'Anladım'}</button></div>`;panel.querySelector('button').addEventListener('click',()=>{try{localStorage.setItem(key,JSON.stringify({version:1,expires:Date.now()+lifetime}))}catch{}panel.hidden=true;if(opener)opener.focus()})}
+ render();document.addEventListener('law:languagechange',render);
+ document.querySelectorAll('[data-cookie-notice-open]').forEach(button=>button.addEventListener('click',()=>{opener=button;panel.hidden=false;panel.focus()}));
+ const clear=document.querySelector('#clear-preferences');if(clear)clear.addEventListener('click',()=>{try{for(const item of ['aslan-sahingoz-language','aslan-sahingoz-theme',key])localStorage.removeItem(item);location.reload()}catch{document.querySelector('#preferences-status').textContent=document.documentElement.lang==='en'?'Browser settings prevent clearing preferences.':'Tarayıcı ayarları tercihlerin silinmesini engelliyor.'}});
+})();
