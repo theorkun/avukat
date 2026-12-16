@@ -19,11 +19,14 @@ home=home.replace(/<section class="statement"[\s\S]*?<\/section>/g,'');
 home=home.replace(/href="#calisma-alanlari"/g,'href="calisma-alanlari.html"').replace(/href="#iletisim"/g,'href="#randevu"');
 home=home.replace(/<a class="nav-framed" href="#yaklasim">[\s\S]*?<\/a>/g,'').replace(/href="#randevu"/g,'href="randevu.html"');
 if(!home.includes('booking-privacy.css'))home=home.replace('</head>','<link rel="stylesheet" href="booking-privacy.css?v=1"></head>');
-home=home.replace(/appointment.js\?v=\d+/,'appointment.js?v=2');
+home=home.replace(/appointment.js\?v=\d+/,'appointment.js?v=3');
 home=home.replace(/<dialog id="privacy-dialog">[\s\S]*?<\/dialog>/,read('src/privacy-dialog.html'));
 if(fs.existsSync(path.join(root,'src/footer.html')))home=home.replace(/<footer>[\s\S]*?<\/footer>/,read('src/footer.html'));
 
 home=home.replace(/style.css\?v=\d+/,'style.css?v=27').replace(/app.js\?v=\d+/,'app.js?v=5').replace(/translations.js\?v=\d+/,'translations.js?v=2');
+const homePractices=require('./home-practices.cjs')({content,menuIcon,escape});
+if(home.includes('class="principles"'))home=home.replace(/<section class="principles"[\s\S]*?<\/section>/,homePractices.html);
+else if(home.includes('class="home-practices"'))home=home.replace(/<section class="home-practices"[\s\S]*?<\/section>/,homePractices.html);
 fs.writeFileSync(path.join(dist,'index.html'),home);
 const header=home.match(/<header class="site-header">[\s\S]*?<\/header>/)[0];
 const footer=home.match(/<footer>[\s\S]*?<\/footer>/)[0];
@@ -44,7 +47,7 @@ const additions={
  'Mesleki özgeçmişini, eğitimini ve çalışma yaklaşımını yakından inceleyin.':'Explore his professional background, education and approach.',
  'Özgeçmişi İnceleyin':'Read the Biography','Alanı Ayrıntılı İncele':'Explore This Practice Area','Tüm Çalışma Alanları':'All Practice Areas','Aslan Şahingöz Kimdir?':'About Aslan Şahingöz','HAKKIMDA':'ABOUT','EĞİTİM & MESLEKİ YAŞAM':'EDUCATION & PROFESSIONAL BACKGROUND','Bağımsızlık':'Independence','Gizlilik':'Confidentiality','Mesleki özen':'Professional care','Çalışma Alanlarını İnceleyin':'Explore Practice Areas','Özgeçmiş kaynağı':'Biography source','Ana Sayfa':'Home','Sayfa yolu':'Breadcrumbs','Konunuzu birlikte değerlendirelim.':"Let's consider your matter together.",'Görüşmek istediğiniz alanı seçerek ilgili sayfayı inceleyebilirsiniz.':'Select an area to explore its dedicated page.','Hukuki çalışma alanlarını ve her alana ait tanıtım sayfalarını inceleyin.':'Explore the practice areas and their dedicated pages.','Görüşülebilecek konular':'Topics for Discussion','Her mesele kendi koşullarıyla ele alınır.':'Every matter is considered in its own context.','İlk görüşmede ihtiyaçlarınız, ilgili belgeler ve öncelikleriniz birlikte değerlendirilir. Hizmet kapsamı ve izlenebilecek adımlar, somut konuya göre ayrıca görüşülür.':'The first meeting considers your needs, relevant documents and priorities. The scope of services and possible next steps are discussed in relation to the specific matter.','Bu sayfa genel bilgilendirme amacı taşır. Kişisel durumunuza ilişkin hukuki görüş yerine geçmez.':'This page provides general information and does not replace legal advice on your individual circumstances.','Diğer Çalışma Alanları':'Other Practice Areas','Diğer çalışma alanları':'Other practice areas','Çalışma alanları alt menüsü':'Practice areas submenu'
 };
-Object.assign(additions,extraTranslations);
+Object.assign(additions,extraTranslations,homePractices.translations);
 Object.assign(additions,{'Avukat profili':'Attorney profile','Mesleki başlangıç':'Practising since','Çalışma yeri':'Based in','Mesleki özgeçmiş':'Professional biography','Eğitim ve mesleki başlangıç':'Education and early practice','Akademik çalışmalar ve eğitimler':'Academic work and training','Çalışma alanları ve mesleki ilkeler':'Practice areas and professional principles'});
 Object.assign(additions,{'Blog':'Blog','HUKUKİ ÇALIŞMA ALANLARI':'LEGAL PRACTICE AREAS','İhtiyacınıza uygun alanı keşfedin.':'Explore the area that suits your needs.','Tüm Alanlar':'All Areas','Hukuk yazıları ve mesleki notlar':'Legal articles and professional notes','Hukuk yazıları ve mesleki notlar.':'Legal articles and professional notes.','HUKUK YAZILARI':'LEGAL ARTICLES','Hukuki konulara dair yazılar ve mesleki notlar.':'Articles on legal topics and professional notes.','YAKINDA':'COMING SOON','Yazılar hazırlanıyor.':'Articles are being prepared.','Yeni içerikler hazırlandıkça bu sayfada yer alacak.':'New content will appear here as it becomes available.','Blog — Aslan Şahingöz':'Blog — Aslan Şahingöz'});
 additions['Türk bayrağı ve Mustafa Kemal Atatürk']='Turkish flag and Mustafa Kemal Atatürk';
